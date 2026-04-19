@@ -1,0 +1,35 @@
+{
+  "levelId": 3,
+  "levelName": "Çelik Seçim",
+  "subtitle": "İki ok var. Sadece biri çalışır.",
+  "difficulty": 2,
+  "energy": 1,
+  "cols": 9,
+  "rows": 12,
+  "blocks": [
+    {
+      "x": 5,
+      "y": 10,
+      "type": "Goal",
+      "rotation": 0
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "type": "SteelWall",
+      "rotation": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "type": "Arrow",
+      "rotation": 0
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "type": "Arrow",
+      "rotation": 0
+    }
+  ]
+}

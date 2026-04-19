@@ -1,0 +1,41 @@
+{
+  "levelId": 7,
+  "levelName": "Tahribat",
+  "subtitle": "Önce patlat, sonra geç. Sıra önemli.",
+  "difficulty": 4,
+  "energy": 2,
+  "cols": 9,
+  "rows": 12,
+  "blocks": [
+    {
+      "x": 4,
+      "y": 10,
+      "type": "Goal",
+      "rotation": 0
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "type": "SteelWall",
+      "rotation": 0
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "type": "TNT",
+      "rotation": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "type": "Arrow",
+      "rotation": 0
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "type": "Arrow",
+      "rotation": 0
+    }
+  ]
+}
