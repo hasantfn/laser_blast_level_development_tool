@@ -1,0 +1,25 @@
+{
+  "id": 7,
+  "name": "Tahribat",
+  "subtitle": "Önce patlat, sonra geç. Sıra önemli.",
+  "difficulty": 4,
+  "energy": 2,
+  "hint": "TNT'yi önce ateşle. Diğer ok yolu açık olunca geçer.",
+  "solution": "1) AU(11,3) → UP → TNT(7,3) BOOM → destroys ST(6,4) | 2) AU(11,4) → UP → cleared → GOAL(1,4) | WRONG ORDER → FAIL",
+  "cols": 9,
+  "rows": 12,
+  "map": [
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,1,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,3,0,0,0,0],
+    [0,0,0,4,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,8,8,0,0,0,0]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": 16,
+  "name": "Çift Ateş",
+  "subtitle": "İki hamle, iki yol. Sıralamanı bilmeden geçemezsin.",
+  "difficulty": 5,
+  "energy": 2,
+  "hint": "Sol ok önce patlat, çeliği temizle. Sonra sağ ok uzun yolu kat.",
+  "solution": "1) AU(11,2) → UP → MS(9,2) → RIGHT → TNT(9,5) BOOM → destroys ST(8,5) | 2) AU(11,5) → UP → cleared → MB(4,5) → LEFT → MB(4,2) → UP → GOAL(0,2)",
+  "cols": 9,
+  "rows": 12,
+  "map": [
+    [0,0,1,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,7,0,0,7,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,3,0,0,0],
+    [0,0,6,0,0,4,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,8,0,0,8,0,0,0]
+  ]
+}

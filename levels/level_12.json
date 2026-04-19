@@ -1,0 +1,25 @@
+{
+  "id": 12,
+  "name": "Sıralı Patlama",
+  "subtitle": "Önce temizle, sonra geç. Ters yaparsan kaybedersin.",
+  "difficulty": 4,
+  "energy": 2,
+  "hint": "Sol ok önce patlatmalı. Çeliği temizlemeden sağ ok geçemez.",
+  "solution": "1) AU(11,3) → UP → MS(8,3) → RIGHT → TNT(8,6) BOOM → destroys ST(7,6) | 2) AU(11,6) → UP → cleared path → GOAL(1,6)",
+  "cols": 9,
+  "rows": 12,
+  "map": [
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,1,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,3,0,0],
+    [0,0,0,6,0,0,4,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,8,0,0,8,0,0]
+  ]
+}

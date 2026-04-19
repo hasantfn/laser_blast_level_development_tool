@@ -1,0 +1,25 @@
+{
+  "id": 17,
+  "name": "Ters Dünya",
+  "subtitle": "Sağ ok yanlış görünür ama doğruyu yapar.",
+  "difficulty": 5,
+  "energy": 1,
+  "hint": "Sol ok aynaya çarpar, sağ ve daha uzağa gider. Mantığa aykırı olanı dene.",
+  "solution": "AU(11,5) → UP → PR(7,5) → RIGHT split → AR relay(7,7) → RIGHT → MB(7,8) → DOWN → GOAL(11,8) | AU(11,3) → MS(9,3) → RIGHT → ST(9,6) → FAIL",
+  "cols": 9,
+  "rows": 12,
+  "map": [
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,3,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,5,0,11,7],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,6,0,0,3,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,8,0,8,0,0,1]
+  ]
+}

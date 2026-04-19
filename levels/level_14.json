@@ -1,0 +1,25 @@
+{
+  "id": 14,
+  "name": "Prizma Tuzağı",
+  "subtitle": "Işın ikiye bölünür — sadece bir kolu hedefe ulaşır.",
+  "difficulty": 4,
+  "energy": 1,
+  "hint": "Prizma vardığında sol kol hedefe gider. Sağ çeliğe çarpar.",
+  "solution": "AU(11,4) → UP → PR(6,4) → LEFT → MB(6,1) → UP → GOAL(1,1) | RIGHT → ST(6,7) dies | AU(11,7) → ST(6,7) FAIL",
+  "cols": 9,
+  "rows": 12,
+  "map": [
+    [0,0,0,0,0,0,0,0,0],
+    [0,1,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,7,0,0,5,0,0,3,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,8,0,0,8,0]
+  ]
+}

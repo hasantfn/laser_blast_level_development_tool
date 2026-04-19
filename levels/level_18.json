@@ -1,0 +1,25 @@
+{
+  "id": 18,
+  "name": "Büyük Final",
+  "subtitle": "Her mekanik burada. Tümünü kullan.",
+  "difficulty": 5,
+  "energy": 2,
+  "hint": "Sol önce patlat. Sağ sonra iki aynadan geçerek hedefe ulaşır.",
+  "solution": "1) AU(11,1) → UP → MS(9,1) → RIGHT → TNT(9,7) BOOM → destroys ST(8,7) | 2) AU(11,7) → UP → cleared → MB(4,7) → LEFT → MB(4,4) → UP → GOAL(0,4)",
+  "cols": 9,
+  "rows": 12,
+  "map": [
+    [0,0,0,0,1,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,3,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,7,0,0,7,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,2,0,0,0,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,0,0,0,0,0,0,3,0],
+    [0,6,0,0,0,0,0,4,0],
+    [0,0,0,0,0,0,0,0,0],
+    [0,8,0,0,0,0,0,8,0]
+  ]
+}
